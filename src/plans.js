@@ -7,15 +7,15 @@ export const PLANS = {
   gross: {
     id: "gross",
     label: "Großer Plan (316)",
-    // Airtable: "Standplan November 2026"
-    tableId: "tblbs2veICLq8COy0",
+    // Airtable: "Standplan Dezember 2026"
+    tableId: "tbladpuKv9agZbk9f",
     fields: {
-      standnummer: "fldqEEo3lY6xupXzE",
-      status: "fldIvlXMVtjaoNpBf",
-      aussteller: "fldosLg9j0UvnJVXK",
-      notes: "fldUb5jvftBYQ3jdi",
-      bezahlt: "fldnKOp2h1rfUAHLh",
-      re_nr: "fldm2h7UQTchrjyLk",
+      standnummer: "fldzr0IChk9SVovxf",
+      status: "fldUI8afw6lgcGmgY",
+      aussteller: "fldOaFoTRilvspEra",
+      notes: "fldyD5wl2yQlkf4fb",
+      bezahlt: "fldrwM5O4gPUEpDP0",
+      re_nr: "fldpfVP2z3e3BnhrF",
     },
     layout: "./layout.js",
   },
